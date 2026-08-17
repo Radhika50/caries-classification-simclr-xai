@@ -1,0 +1,13 @@
+torch>=2.0.0
+torchvision>=0.15.0
+timm
+numpy
+scipy
+scikit-learn
+matplotlib
+seaborn
+opencv-python
+pillow
+tqdm
+gradio
+git+https://github.com/openai/CLIP.git
